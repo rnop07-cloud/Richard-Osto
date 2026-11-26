@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Richard Niovanny Osto Parra | Portal Científico en Ciencias Administrativas y Gerenciales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        academic: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#243b53',
+                            900: '#102a43',
+                            950: '#0a1c2e',
+                        },
+                        gold: {
+                            500: '#c59b27',
+                            600: '#a67f19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .academic-pattern {
+            background-color: #0a1c2e;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .tab-active {
+            border-bottom: 3px solid #c59b27;
+            color: #102a43;
+            font-weight: 600;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9fb3c8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #627d98;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-academic-800 selection:text-white">
+
+    <!-- Barra Superior Institucional -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg bg-academic-900 text-white flex items-center justify-center font-serif font-bold text-lg shadow-sm border border-gold-500/40">
+                        RO
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-academic-900 text-base sm:text-lg block leading-tight">Dr. Richard Niovanny Osto Parra</span>
+                        <span class="text-xs text-slate-500 hidden sm:block">Ph.D. en Ciencias Administrativas y Gerenciales • Postdoc. Finanzas Cuánticas (UC)</span>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#perfil" class="hover:text-academic-900 transition py-2">Perfil e Identificadores</a>
+                    <a href="#publicaciones" class="hover:text-academic-900 transition py-2">Publicaciones Científicas</a>
+                    <a href="#debates" class="hover:text-academic-900 transition py-2">Foro de Debate (5 Ejes)</a>
+                    <a href="#conectar" class="hover:text-academic-900 transition py-2">Conectar</a>
+                </nav>
+                <div class="flex items-center space-x-2">
+                    <button onclick="openModal('newPubModal')" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md text-academic-900 bg-academic-100 hover:bg-academic-200 transition">
+                        <i class="fas fa-plus"></i> Publicar Hallazgo
+                    </button>
+                    <a href="#conectar" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-medium rounded-md text-white bg-academic-900 hover:bg-academic-800 transition shadow-sm">
+                        <i class="fas fa-handshake"></i> Colaborar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Encabezado Académico -->
+    <section id="perfil" class="academic-pattern text-white py-12 sm:py-16 border-b border-academic-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-5">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-academic-800/90 border border-academic-600 text-xs text-academic-100">
+                        <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                        <span>Autor del Modelo Riemanniano para Fintech en Economías Volátiles • AISS & Ontoestrategia</span>
+                    </div>
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+                        Dr. Richard Niovanny Osto Parra
+                    </h1>
+                    <p class="text-academic-100 text-sm sm:text-base max-w-3xl leading-relaxed font-light">
+                        <strong>Ph.D. en Ciencias Administrativas y Gerenciales</strong> | Postdoctorado en Finanzas Cuánticas (Universidad de Carabobo, Venezuela). Consultor Gerencial Independiente (Presidente de Finanses, C.A.), Profesor Instructor en la <strong>Universidad José Antonio Páez (UJAP)</strong> y Profesor Instructor en la <strong>Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional (UNEFA)</strong>, Carabobo, Venezuela.
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-2 text-xs">
+                        <a href="https://orcid.org/0000-0003-3564-3463" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 transition">
+                            <i class="fab fa-orcid text-[#A6CE39] text-sm"></i> ORCID: 0000-0003-3564-3463
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=tzbBBMYAAAAJ&hl=es" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 transition">
+                            <i class="fas fa-graduation-cap text-sky-300 text-sm"></i> Google Scholar
+                        </a>
+                        <a href="https://www.researchgate.net/profile/Richard-Osto?ev=hdr_xprf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 transition">
+                            <i class="fab fa-researchgate text-teal-300 text-sm"></i> ResearchGate
+                        </a>
+                        <a href="https://www.researchgate.net/profile/Richard-Osto/stats" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 transition">
+                            <i class="fas fa-chart-line text-emerald-300 text-sm"></i> RG Stats
+                        </a>
+                        <a href="https://www.linkedin.com/in/dr-richard-niovanny-osto-parra-182b877b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 transition">
+                            <i class="fab fa-linkedin text-blue-300 text-sm"></i> LinkedIn
+                        </a>
+                        <span class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-academic-800/90 border border-gold-500/40 text-amber-200" title="Registro Científico Venezolano">
+                            <i class="fas fa-fingerprint text-gold-500"></i> Rectiven: 4b897a6d-dd41-4bd6-87c0-393234cacdd6
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Identidad Académica -->
+                <div class="lg:col-span-4">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-xl p-6 shadow-xl">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="image_e4d2c1.png" alt="Dr. Richard Niovanny Osto Parra" class="w-20 h-20 rounded-full object-cover object-top border-2 border-gold-500 shadow-md bg-academic-800 shrink-0">
+                            <div>
+                                <h2 class="font-serif font-bold text-base text-white leading-snug">Dr. Richard N. Osto P.</h2>
+                                <p class="text-xs text-academic-200 mt-0.5">Ph.D. Ciencias Administrativas y Gerenciales</p>
+                                <p class="text-[11px] text-amber-300 mt-0.5"><i class="fas fa-envelope mr-1"></i> rosto25@ujap.edu.ve</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-xs text-academic-100 border-t border-white/10 pt-4">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-university text-gold-500 mt-0.5"></i>
+                                <span><strong>UJAP & UNEFA (Carabobo):</strong> Profesor Instructor y Docente de Postgrado (DIP).</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-atom text-gold-500 mt-0.5"></i>
+                                <span><strong>Postdoctorado en Finanzas Cuánticas:</strong> Universidad de Carabobo (UC-Venezuela).</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-briefcase text-gold-500 mt-0.5"></i>
+                                <span><strong>Consultor Gerencial Independiente:</strong> Presidente de Finanses, C.A. & Investigador ONCTI.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-compass text-gold-500 mt-0.5"></i>
+                                <span><strong>Línea Matriz:</strong> Finanzas Disruptivas, IA Agéntica, Cuántica y Valor Sostenible en las Ciencias Empresariales.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+            <!-- Columna Izquierda (8 cols): Publicaciones y Foro de Debate -->
+            <div class="lg:col-span-8 space-y-10">
+
+                <!-- Sección 1: Líneas de Investigación -->
+                <section class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <h2 class="font-serif text-xl font-bold text-academic-900 flex items-center gap-2">
+                            <i class="fas fa-microscope text-gold-600"></i> Líneas de Investigación y Frontera Epistémica
+                        </h2>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded bg-academic-50 text-academic-800 border border-academic-200">
+                            Finanzas Disruptivas, IA, Cuántica y Valor Sostenible
+                        </span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slate-100 hover:border-academic-300 transition">
+                            <h3 class="font-semibold text-academic-900 text-sm mb-1">1. Finanzas Disruptivas, Cuántica y Modelos Riemannianos</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Valoración dinámica de intangibles en Fintech, calibración vectorial en espacios no euclidianos, ruptura del WACC lineal y gobernanza con criptografía poscuántica en economías volátiles.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slate-100 hover:border-academic-300 transition">
+                            <h3 class="font-semibold text-academic-900 text-sm mb-1">2. IA Agéntica, Ontoestrategia y Quinto Pilar Gerencial</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Formalización de los Ambientes Incomprensibles de Singularidad Subyacente (AISS), Integración de Estrategias Definidas (IDS), Dasein organizacional (OWL/RDF) y la "Comprensión" como quinto pilar administrativo.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slate-100 hover:border-academic-300 transition">
+                            <h3 class="font-semibold text-academic-900 text-sm mb-1">3. Valor Sostenible, Ética Disruptiva y Gestión Criolla</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Articulación entre restricciones materiales objetivas y agencia subjetiva (efectuación, bricolage organizacional y antifragilidad) frente a la opacidad algorítmica y el trabajo digital.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slate-100 hover:border-academic-300 transition">
+                            <h3 class="font-semibold text-academic-900 text-sm mb-1">4. Gerentes Tecnológicos Nativos (GTN) e Industria 4.0/5.0</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Cosmovisión estratégica de directivos y emprendedores nativos digitales (18–40 años), teledetección de mercado, logística portuaria inteligente y dirección por objetivos adaptativos.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 2: Repositorio de Hallazgos y Publicaciones Científicas -->
+                <section id="publicaciones" class="space-y-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="font-serif text-2xl font-bold text-academic-900">Producción Científica y Hallazgos</h2>
+                            <p class="text-sm text-slate-600">Artículos indexados, libros, ponencias de congreso y ensayos teóricos (2022–2026).</p>
+                        </div>
+                        <button onclick="openModal('newPubModal')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-academic-900 text-white text-xs font-medium hover:bg-academic-800 transition shadow-sm">
+                            <i class="fas fa-file-upload"></i> Registrar Nueva Publicación
+                        </button>
+                    </div>
+
+                    <!-- Barra de Filtros y Búsqueda -->
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex flex-col sm:flex-row gap-3">
+                        <div class="relative flex-1">
+                            <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                            <input type="text" id="searchInput" oninput="filterPublications()" placeholder="Buscar por título, AISS, WACC, Riemann, IA agéntica, GTN, OCAMAR..." class="w-full pl-9 pr-4 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-academic-500">
+                        </div>
+                        <select id="categoryFilter" onchange="filterPublications()" class="px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-academic-500">
+                            <option value="all">Todas las líneas</option>
+                            <option value="Finanzas Disruptivas y Cuántica">Finanzas Disruptivas y Cuántica</option>
+                            <option value="IA Agéntica y Ontoestrategia">IA Agéntica y Ontoestrategia</option>
+                            <option value="Complejidad y Ética Empresarial">Complejidad y Ética Empresarial</option>
+                            <option value="Estrategia, Logística y GTN">Estrategia, Logística y GTN</option>
+                        </select>
+                    </div>
+
+                    <!-- Lista de Publicaciones (Renderizada dinámicamente por JS) -->
+                    <div id="publicationsList" class="space-y-4"></div>
+                    <div id="noResultsMsg" class="hidden text-center py-8 bg-white rounded-xl border border-slate-200 text-slate-500 text-sm">
+                        No se encontraron publicaciones que coincidan con los criterios de búsqueda.
+                    </div>
+                </section>
+
+                <!-- Sección 3: Foro de Debate Científico e Intercambio de Ideas -->
+                <section id="debates" class="space-y-4 pt-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="font-serif text-2xl font-bold text-academic-900">Temas para Discutir: 5 Ejes de Frontera (2026)</h2>
+                            <p class="text-sm text-slate-600">Espacio abierto para réplicas epistemológicas, contraste empírico y discusión académica entre pares.</p>
+                        </div>
+                        <button onclick="openModal('debateModal')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-gold-600 text-white text-xs font-medium hover:bg-gold-500 transition shadow-sm">
+                            <i class="fas fa-comments"></i> Abrir Nuevo Debate
+                        </button>
+                    </div>
+
+                    <div id="debatesList" class="space-y-5"></div>
+                </section>
+
+            </div>
+
+            <!-- Columna Derecha (4 cols): Métricas, Redes y Conexión Académica -->
+            <aside class="lg:col-span-4 space-y-6">
+
+                <!-- Resumen Bibliométrico / Actividad -->
+                <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-serif font-bold text-academic-900 text-base mb-4 border-b border-slate-100 pb-2">
+                        Indicadores de Producción
+                    </h3>
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3 rounded-lg bg-academic-50 border border-academic-100">
+                            <div id="statPublications" class="text-2xl font-bold text-academic-900">8</div>
+                            <div class="text-[11px] text-slate-600 font-medium mt-0.5">Obras y Artículos</div>
+                        </div>
+                        <div class="p-3 rounded-lg bg-amber-50 border border-amber-100">
+                            <div id="statDebates" class="text-2xl font-bold text-amber-900">5</div>
+                            <div class="text-[11px] text-amber-800 font-medium mt-0.5">Ejes de Debate</div>
+                        </div>
+                        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+                            <div class="text-2xl font-bold text-academic-800">4</div>
+                            <div class="text-[11px] text-slate-600 font-medium mt-0.5">Líneas Activas</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-600 space-y-2">
+                        <div class="flex justify-between">
+                            <span>Acreditación Nacional:</span>
+                            <span class="font-semibold text-academic-900">Investigador ONCTI</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Registro Rectiven:</span>
+                            <span class="font-mono text-[11px] text-slate-700">4b897a6d...cacdd6</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Revistas Principales:</span>
+                            <span class="font-semibold text-academic-900">REGyO / FACES</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perfiles Científicos Verificados -->
+                <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-serif font-bold text-academic-900 text-base mb-4 border-b border-slate-100 pb-2">
+                        Perfiles e Índices Científicos
+                    </h3>
+                    <div class="space-y-2.5 text-xs">
+                        <a href="https://orcid.org/0000-0003-3564-3463" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-academic-400 hover:bg-slate-50 transition group">
+                            <span class="flex items-center gap-2.5 font-medium text-slate-800">
+                                <i class="fab fa-orcid text-[#A6CE39] text-base"></i> ORCID iD
+                            </span>
+                            <span class="text-slate-500 group-hover:text-academic-900">0000-0003-3564-3463 <i class="fas fa-external-link-alt ml-1 text-[10px]"></i></span>
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=tzbBBMYAAAAJ&hl=es" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-academic-400 hover:bg-slate-50 transition group">
+                            <span class="flex items-center gap-2.5 font-medium text-slate-800">
+                                <i class="fas fa-graduation-cap text-sky-600 text-base"></i> Google Scholar
+                            </span>
+                            <span class="text-slate-500 group-hover:text-academic-900">Citas e Índice h <i class="fas fa-external-link-alt ml-1 text-[10px]"></i></span>
+                        </a>
+                        <a href="https://www.researchgate.net/profile/Richard-Osto?ev=hdr_xprf" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-academic-400 hover:bg-slate-50 transition group">
+                            <span class="flex items-center gap-2.5 font-medium text-slate-800">
+                                <i class="fab fa-researchgate text-teal-600 text-base"></i> ResearchGate
+                            </span>
+                            <span class="text-slate-500 group-hover:text-academic-900">Preprints & Full-Text <i class="fas fa-external-link-alt ml-1 text-[10px]"></i></span>
+                        </a>
+                        <a href="https://www.researchgate.net/profile/Richard-Osto/stats" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-academic-400 hover:bg-slate-50 transition group">
+                            <span class="flex items-center gap-2.5 font-medium text-slate-800">
+                                <i class="fas fa-chart-bar text-emerald-600 text-base"></i> ResearchGate Stats
+                            </span>
+                            <span class="text-slate-500 group-hover:text-academic-900">Métricas de Impacto <i class="fas fa-external-link-alt ml-1 text-[10px]"></i></span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/dr-richard-niovanny-osto-parra-182b877b" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-academic-400 hover:bg-slate-50 transition group">
+                            <span class="flex items-center gap-2.5 font-medium text-slate-800">
+                                <i class="fab fa-linkedin text-blue-700 text-base"></i> LinkedIn Académico
+                            </span>
+                            <span class="text-slate-500 group-hover:text-academic-900">Red Profesional <i class="fas fa-external-link-alt ml-1 text-[10px]"></i></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulario de Conexión Académica y Consultoría -->
+                <div id="conectar" class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-serif font-bold text-academic-900 text-base mb-1">
+                        Conectar y Co-Investigar
+                    </h3>
+                    <p class="text-xs text-slate-500 mb-4">
+                        Propuestas de coautoría, jurados de tesis doctoral, ponencias internacionales o consultoría gerencial.
+                    </p>
+                    <form onsubmit="handleConnectSubmit(event)" class="space-y-3 text-xs">
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">Nombre y Grado Académico</label>
+                            <input type="text" id="connName" required placeholder="Ej. Dra. María González" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-academic-700">
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">Institución / Universidad</label>
+                            <input type="text" id="connInst" required placeholder="Ej. Universidad de Carabobo / UJAP" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-academic-700">
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">Correo Electrónico</label>
+                            <input type="email" id="connEmail" required placeholder="investigador@universidad.edu" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-academic-700">
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">Motivo de Vinculación</label>
+                            <select id="connType" class="w-full px-3 py-2 border border-slate-300 rounded-lg bg-white focus:outline-none focus:border-academic-700">
+                                <option>Coautoría de Artículo Científico</option>
+                                <option>Invitación a Congreso / Conferencia Magistral</option>
+                                <option>Red de Investigación en Finanzas Cuánticas / IA</option>
+                                <option>Tutoría o Jurado Doctoral (Postgrado)</option>
+                                <option>Consultoría Gerencial Estratégica (Finanses, C.A.)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">Mensaje o Propuesta</label>
+                            <textarea id="connMsg" rows="3" required placeholder="Describa brevemente su propuesta de intercambio..." class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-academic-700"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-2.5 px-4 bg-academic-900 hover:bg-academic-800 text-white font-semibold rounded-lg transition shadow-sm flex items-center justify-center gap-2">
+                            <i class="fas fa-paper-plane"></i> Enviar Solicitud Académica
+                        </button>
+                    </form>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500 text-center">
+                        Contacto institucional directo:<br>
+                        <a href="mailto:rosto25@ujap.edu.ve" class="font-semibold text-academic-800 hover:underline">rosto25@ujap.edu.ve</a>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer Institucional -->
+    <footer class="bg-academic-950 text-academic-200 py-10 mt-12 border-t border-academic-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+            <div>
+                <p class="font-serif font-bold text-white text-sm">Dr. Richard Niovanny Osto Parra, Ph.D.</p>
+                <p class="text-academic-400 mt-1">UJAP • UNEFA • Postdoctorado en Finanzas Cuánticas (UC) • Carabobo, Venezuela</p>
+            </div>
+            <div class="text-center md:text-right text-academic-400">
+                <p>ORCID: 0000-0003-3564-3463 | Rectiven: N° 4b897a6d-dd41-4bd6-87c0-393234cacdd6</p>
+                <p class="mt-1">Correo Institucional: <a href="mailto:rosto25@ujap.edu.ve" class="text-amber-400 hover:underline">rosto25@ujap.edu.ve</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal 1: Detalle / Cita APA 7 de Publicación -->
+    <div id="citationModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-2xl w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex justify-between items-start border-b border-slate-100 pb-3">
+                <h3 id="modalPubTitle" class="font-serif font-bold text-lg text-academic-900 pr-4">Título</h3>
+                <button onclick="closeModal('citationModal')" class="text-slate-400 hover:text-slate-700">
+                    <i class="fas fa-times text-lg"></i>
+                </button>
+            </div>
+            <div class="space-y-3 text-xs">
+                <div>
+                    <span class="font-bold text-slate-700 uppercase tracking-wider block mb-1">Resumen Ejecutivo</span>
+                    <p id="modalPubAbstract" class="text-slate-600 leading-relaxed bg-slate-50 p-3 rounded-lg border border-slate-100"></p>
+                </div>
+                <div>
+                    <span class="font-bold text-slate-700 uppercase tracking-wider block mb-1">Aporte Epistemológico y Hallazgos Clave</span>
+                    <p id="modalPubFindings" class="text-academic-950 leading-relaxed bg-academic-50/70 p-3 rounded-lg border border-academic-200"></p>
+                </div>
+                <div>
+                    <span class="font-bold text-slate-700 uppercase tracking-wider block mb-1">Referencia Bibliográfica (APA 7.ª Ed.)</span>
+                    <div class="flex items-center gap-2 bg-slate-100 p-3 rounded-lg border border-slate-200">
+                        <p id="modalPubApa" class="font-mono text-[11px] text-slate-800 flex-1 select-all"></p>
+                        <button onclick="copyApaCitation()" class="px-3 py-1.5 bg-academic-900 text-white rounded hover:bg-academic-800 transition shrink-0">
+                            <i class="fas fa-copy mr-1"></i> Copiar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Registrar Nueva Publicación -->
+    <div id="newPubModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-2xl border border-slate-200">
+            <div class="flex justify-between items-center border-b border-slate-100 pb-3 mb-4">
+                <h3 class="font-serif font-bold text-lg text-academic-900">Publicar Nuevo Hallazgo o Artículo</h3>
+                <button onclick="closeModal('newPubModal')" class="text-slate-400 hover:text-slate-700">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form onsubmit="handleNewPublication(event)" class="space-y-3 text-xs">
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Título del Artículo o Ponencia</label>
+                    <input type="text" id="pubTitle" required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Autores</label>
+                        <input type="text" id="pubAuthors" value="Dr. Richard N. Osto P." required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                    </div>
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Año</label>
+                        <input type="number" id="pubYear" value="2026" required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Revista / Congreso / Editorial</label>
+                        <input type="text" id="pubJournal" required placeholder="Ej. Revista REGyO / Congreso FACES-UC" class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                    </div>
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Línea de Investigación</label>
+                        <select id="pubCategory" class="w-full px-3 py-2 border border-slate-300 rounded-lg bg-white">
+                            <option>Finanzas Disruptivas y Cuántica</option>
+                            <option>IA Agéntica y Ontoestrategia</option>
+                            <option>Complejidad y Ética Empresarial</option>
+                            <option>Estrategia, Logística y GTN</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Resumen (Abstract)</label>
+                    <textarea id="pubAbstract" rows="3" required class="w-full px-3 py-2 border border-slate-300 rounded-lg"></textarea>
+                </div>
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Hallazgos Principales</label>
+                    <textarea id="pubFindings" rows="2" required class="w-full px-3 py-2 border border-slate-300 rounded-lg"></textarea>
+                </div>
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Palabras Clave (separadas por coma)</label>
+                    <input type="text" id="pubKeywords" required placeholder="AISS, Finanzas Cuánticas, Ontoestrategia" class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                </div>
+                <div class="pt-2 flex justify-end gap-2">
+                    <button type="button" onclick="closeModal('newPubModal')" class="px-4 py-2 rounded-lg border border-slate-300 text-slate-700">Cancelar</button>
+                    <button type="submit" class="px-4 py-2 rounded-lg bg-academic-900 text-white font-medium hover:bg-academic-800">Publicar en Repositorio</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal 3: Abrir Nuevo Debate Científico -->
+    <div id="debateModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-2xl border border-slate-200">
+            <div class="flex justify-between items-center border-b border-slate-100 pb-3 mb-4">
+                <h3 class="font-serif font-bold text-lg text-academic-900">Proponer Nuevo Eje de Debate Científico</h3>
+                <button onclick="closeModal('debateModal')" class="text-slate-400 hover:text-slate-700">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form onsubmit="handleNewDebate(event)" class="space-y-3 text-xs">
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Pregunta Problematizadora / Título del Debate</label>
+                    <input type="text" id="debateTitle" required placeholder="Ej. ¿Cómo auditar algoritmos cuánticos en tesorerías emergentes?" class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Eje Temático</label>
+                        <select id="debateCategory" class="w-full px-3 py-2 border border-slate-300 rounded-lg bg-white">
+                            <option>Finanzas Disruptivas y Cuántica</option>
+                            <option>IA Agéntica y Gobernanza Algorítmica</option>
+                            <option>Epistemología y Quinto Pilar</option>
+                            <option>Ontoestrategia Computacional</option>
+                            <option>Gerentes Tecnológicos Nativos (GTN)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-medium text-slate-700 mb-1">Proponente (Nombre y Filiación)</label>
+                        <input type="text" id="debateAuthor" required placeholder="Ej. Dr. Richard N. Osto P." class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-medium text-slate-700 mb-1">Planteamiento Epistemológico y Tensiones</label>
+                    <textarea id="debateSummary" rows="4" required placeholder="Exponga el problema científico y las posturas en tensión..." class="w-full px-3 py-2 border border-slate-300 rounded-lg"></textarea>
+                </div>
+                <div class="pt-2 flex justify-end gap-2">
+                    <button type="button" onclick="closeModal('debateModal')" class="px-4 py-2 rounded-lg border border-slate-300 text-slate-700">Cancelar</button>
+                    <button type="submit" class="px-4 py-2 rounded-lg bg-gold-600 text-white font-medium hover:bg-gold-500">Abrir Discusión</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notificación Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-academic-900 text-white text-xs px-4 py-3 rounded-lg shadow-xl border border-gold-500/40 flex items-center gap-2.5">
+        <i class="fas fa-check-circle text-gold-500 text-sm"></i>
+        <span id="toastMsg">Acción completada.</span>
+    </div>
+
+    <script>
+        // Corpus completo de publicaciones científicas del Dr. Richard Niovanny Osto Parra (2022 - 2026)
+        const publicationsData = [
+            {
+                id: 1,
+                title: "Valoración de activos intangibles: La frontera invisible de las finanzas disruptivas, modelos riemannianos, atractores AISS y la intervención de sistemas agénticos en empresas de tecnología financiera",
+                authors: "Dr. Richard N. Osto P. (UJAP), Dr. Luis Fernando Hurtado Dovale (UC) & Dr. José Rafael Pineda R. (UC)",
+                journal: "Congreso Científico FACES-UC • Finanzas Disruptivas",
+                year: 2026,
+                category: "Finanzas Disruptivas y Cuántica",
+                abstract: "Analiza la insuficiencia de modelos lineales tradicionales como el WACC y el CAPM frente a mercados no euclidianos deformados por Ambientes Incomprensibles de Singularidad Subyacente (AISS). Propone la recalibración dinámica en milisegundos mediante sistemas agénticos de IA, mapeo de geodésicas estratégicas, Explicabilidad Algorítmica (XAI) e Integración de Estrategias Definidas (IDS).",
+                findings: "Demuestra que en ecosistemas Fintech volátiles la tasa de descuento debe mutar de un escalar estático a una superficie matemática dinámica calibrada por agentes autónomos, institucionalizando la 'Comprensión' como quinto pilar administrativo para garantizar auditoría transparente.",
+                keywords: ["AISS", "Espacio Riemanniano", "WACC", "Sistemas Agénticos", "XAI", "Valoración de Intangibles"],
+                apa: "Osto, R. N., Hurtado, L. F., & Pineda, J. R. (2026). Valoración de activos intangibles: La frontera invisible de las finanzas disruptivas, modelos riemannianos, atractores AISS y la intervención de sistemas agénticos en empresas de tecnología financiera. Congreso FACES-UC, Valencia, Venezuela."
+            },
+            {
+                id: 2,
+                title: "Sistemas Agénticos en Ambientes Incomprensibles VUCA-BANI: Un Ensayo Teórico sobre Finanzas Organizacionales",
+                authors: "Dr. Richard Niovanny Osto Parra (UJAP)",
+                journal: "Congreso Internacional de Ciencias Administrativas y Financieras",
+                year: 2026,
+                category: "IA Agéntica y Ontoestrategia",
+                abstract: "Examina mediante un círculo hermenéutico-ontológico la integración de la IA agéntica en la estrategia financiera y la tesorería corporativa. Analiza vulnerabilidades no lineales emergentes como los Agent Flash Crashes y las fallas de contención trans-simulacional (caso Irregular) entre entornos sandbox y redes reales.",
+                findings: "Concluye que la supervisión humana diferida resulta inoperante ante ejecuciones en nanosegundos, exigiendo que el CFO adopte una visión ontocomprensiva, aislamiento criptográfico poscuántico y hojas de ruta diferenciadas (tokenización RWA para medianas empresas y consorcios de infraestructura IA para grandes corporaciones).",
+                keywords: ["IA Agéntica", "AISS", "Tesorería Corporativa", "Criptografía Poscuántica", "Antifragilidad", "CFO"],
+                apa: "Osto, R. N. (2026). Sistemas agénticos en ambientes incomprensibles VUCA-BANI: Un ensayo teórico sobre finanzas organizacionales. Universidad José Antonio Páez (UJAP), San Diego, Venezuela."
+            },
+            {
+                id: 3,
+                title: "Ambiente incomprensible y singularidad estratégica como parte del espectro VUCA-BANI en empresas venezolanas",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO), Vol. 10, Núm. 20 (pp. 227-248)",
+                year: 2026,
+                category: "IA Agéntica y Ontoestrategia",
+                abstract: "Analiza la transición conceptual de VUCA hacia BANI como un campo de bifurcaciones y multidimensionalidades donde emergen los Ambientes Incomprensibles de Singularidad Subyacente (AISS). Articula la geometría riemanniana con los sistemas dinámicos de Poincaré, Lorenz y Prigogine.",
+                findings: "Legitima la 'Comprensión' como el quinto pilar de la teoría administrativa global (junto a planificar, organizar, dirigir y controlar) y formaliza la geodésica estratégica como trayectoria de eficiencia en espacios organizacionales curvos.",
+                keywords: ["Ontoestrategia", "Ontointegración", "Comprensión", "AISS", "VUCA-BANI", "Quinto Pilar"],
+                apa: "Osto, R. (2026). Ambiente incomprensible y singularidad estratégica como parte del espectro VUCA-BANI en empresas venezolanas. Revista Estudios Gerenciales y de las Organizaciones, 10(20), 227-248."
+            },
+            {
+                id: 4,
+                title: "La Ontoestrategia Definida y su Ontointegración Estratégica como proceso dinámico en empresas venezolanas",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Libro: Innovación gerencial y cultura organizacional en la era digital (Cap. 10, pp. 133-150)",
+                year: 2026,
+                category: "IA Agéntica y Ontoestrategia",
+                abstract: "Propone una doctrina ontológica para la planificación gerencial en contextos entrópicos inspirada en el Dasein organizacional y la espacialidad existencial de Heidegger. Formaliza la Integración de Estrategias Definidas (IDS) mediante una analogía con la suma de Riemann, proyectando su codificación en lenguajes OWL y RDF para sistemas de IA.",
+                findings: "Establece las bases de la Ontoestrategia Computacional al articular datos discretos semánticos (OWL/RDF) con una curva continua de sentido situado interpretada por la alta gerencia.",
+                keywords: ["Dasein Organizacional", "Ontoestrategia Definida", "OWL / RDF", "IDS", "Suma de Riemann"],
+                apa: "Osto, R. (2026). La ontoestrategia definida y su ontointegración estratégica como proceso dinámico en empresas venezolanas. En N. Ibáñez, W. Aranguren & B. Hamidian (Comps.), Innovación gerencial y cultura organizacional en la era digital (pp. 133-150)."
+            },
+            {
+                id: 5,
+                title: "La Complejidad Administrativa en la Realidad Social Micro-Económica de las Empresas en Venezuela: La disrupción desde la ética empresarial",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO) • Artículo Aceptado (2026)",
+                year: 2026,
+                category: "Complejidad y Ética Empresarial",
+                abstract: "Contrasta las teorías administrativas tayloristas y fayolistas con la realidad microeconómica venezolana (caso General Motors Venezolana vs. súper-app Yummy y Farmatodo), examinando dilemas éticos emergentes como algoritmos BNPL (Cashea), automatización de atención y teletrabajo panóptico.",
+                findings: "Formaliza la 'Gestión Criolla' como un modelo teórico-práctico de alcance universal en sistemas lejos del equilibrio (AISS), sustentado en lógica efectual (Sarasvathy), bricolage organizacional (Weick) y antifragilidad axiológica (Taleb).",
+                keywords: ["Ética Empresarial Disruptiva", "Gestión Criolla", "AISS", "Efectuación", "Bricolage", "Microeconomía"],
+                apa: "Osto, R. N. (2026). La complejidad administrativa en la realidad social micro-económica de las empresas en Venezuela: La disrupción desde la ética empresarial. Revista Estudios Gerenciales y de las Organizaciones."
+            },
+            {
+                id: 6,
+                title: "La Ontoestrategia: Modelo riemanniano para fintech en economías latinoamericanas volátiles",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Libro de Investigación • Grupo Editorial J3V",
+                year: 2025,
+                category: "Finanzas Disruptivas y Cuántica",
+                abstract: "Obra fundacional que introduce la geometría diferencial de Bernhard Riemann en la modelación estratégica y financiera de plataformas tecnológicas en América Latina, conceptualizando los atractores discretos y la curvatura del espacio de decisión empresarial.",
+                findings: "Proporciona el aparato matemático y filosófico del Modelo Riemanniano para Fintech, superando el supuesto euclidiano de mercados estables y lineales.",
+                keywords: ["Modelo Riemanniano", "Fintech", "Ontoestrategia", "Economías Volátiles", "Geometría Diferencial"],
+                apa: "Osto, R. N. (2025). La Ontoestrategia: Modelo riemanniano para fintech en economías latinoamericanas volátiles. Grupo Editorial J3V."
+            },
+            {
+                id: 7,
+                title: "Gerentes y emprendedores tecnológicos nativos y sus estrategias empresariales: La cosmovisión de una nueva realidad organizacional",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO), Vol. 8, Núm. 16 (pp. 259-274)",
+                year: 2024,
+                category: "Estrategia, Logística y GTN",
+                abstract: "Describe las competencias y estrategias de los Gerentes Tecnológicos Nativos (GTN) y Emprendedores Tecnológicos Nativos (ETN) entre 18 y 40 años, analizando su dominio de la teledetección, Big Data, Machine Learning e inversión en intangibles.",
+                findings: "Evidencia que la agilidad operativa e inmediatez de los nativos digitales impulsan la rentabilidad en mercados emergentes, pero requieren equilibrarse con evaluación crítica, paciencia institucional y gestión emocional frente al estrés tecnológico.",
+                keywords: ["Gerentes Tecnológicos Nativos", "GTN", "Nativos Digitales", "Teledetección", "Mercados Emergentes"],
+                apa: "Osto, R. (2024). Gerentes y emprendedores tecnológicos nativos y sus estrategias empresariales: La cosmovisión de una nueva realidad organizacional. Revista Estudios Gerenciales y de las Organizaciones, 8(16), 259-274."
+            },
+            {
+                id: 8,
+                title: "Estrategias definidas para la gestión de los procesos operativos de la Terminal Líquida de OCAMAR-Región Central: Una visión hacia las nuevas tecnologías inteligentes de la Industria 4.0",
+                authors: "Dr. Richard N. Osto P. & MSc. Yusmeri C. Navas P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO), Vol. 8, Núm. 15 (pp. 91-118)",
+                year: 2024,
+                category: "Estrategia, Logística y GTN",
+                abstract: "Investigación de campo (proyecto factible, confiabilidad KR20 = 0,97) en la Terminal Líquida de OCAMAR en Puerto Cabello, Carabobo. Diagnostica brechas de certificación normativa (API 650, ASTM, RACDA) y propone estrategias logísticas apoyadas en IA y software de gestión de proyectos.",
+                findings: "Demuestra cómo la articulación de estrategias logísticas definidas con herramientas de Industria 4.0 optimiza la capacidad instalada de almacenamiento químico y la productividad portuaria.",
+                keywords: ["Industria 4.0", "Procesos Logísticos", "OCAMAR", "Puerto Cabello", "Gestión de Proyectos"],
+                apa: "Osto, R., & Navas, Y. (2024). Estrategias definidas para la gestión de los procesos operativos de la terminal líquida de OCAMAR-región central. Una visión hacia las nuevas tecnologías inteligentes de la industria 4.0. Revista Estudios Gerenciales y de las Organizaciones, 8(15), 91-118."
+            },
+            {
+                id: 9,
+                title: "Integración de estrategias definidas en las empresas de tecnologías financieras en Venezuela: Una mirada multifactorial apoyada en el enfoque de contingencias",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO), Vol. 7, Núm. 14 (pp. 255-276)",
+                year: 2023,
+                category: "Finanzas Disruptivas y Cuántica",
+                abstract: "Formula el constructo teórico de Integración de Estrategias Definidas (IDS) aplicado a empresas Fintech de la región central de Venezuela, sustentado en el Pensamiento Complejo de Edgar Morin y los Sistemas Complejos de Rolando García.",
+                findings: "Modela el 'Volumen Estratégico' y el área bajo la curva de desempeño en el mapa estratégico para compactar estrategias comerciales y tecnológicas frente a turbulencias regulatorias y cambiarias.",
+                keywords: ["IDS", "Fintech Venezuela", "Enfoque de Contingencias", "Pensamiento Complejo", "Mapa Estratégico"],
+                apa: "Osto, R. (2023). Integración de estrategias definidas en las empresas de tecnologías financieras en Venezuela. Una mirada multifactorial apoyada en el enfoque de contingencias. Revista Estudios Gerenciales y de las Organizaciones, 7(14), 255-276."
+            },
+            {
+                id: 10,
+                title: "La administración estratégica en las empresas consultoras venezolanas: Una aproximación multidimensional apoyada en los clásicos gerenciales",
+                authors: "Dr. Richard N. Osto P.",
+                journal: "Revista Estudios Gerenciales y de las Organizaciones (REGyO), Vol. 7, Núm. 13 (pp. 107-130)",
+                year: 2023,
+                category: "Estrategia, Logística y GTN",
+                abstract: "Aborda la brecha de capital gerencial y escalabilidad de emprendimientos en Venezuela tras la pandemia, formalizando la aproximación integral del área bajo la curva de desempeño mediante cálculo integral aplicado al mapa estratégico.",
+                findings: "Sienta las bases matemáticas iniciales del modelo IDS demostrando que la integración sinérgica de estrategias acorta la distancia operativa hacia la rentabilidad sostenible.",
+                keywords: ["Administración Estratégica", "Consultoría Gerencial", "Modelo IDS", "Sistemas Complejos"],
+                apa: "Osto, R. (2023). La administración estratégica en las empresas consultoras venezolanas. Una aproximación multidimensional apoyada en los clásicos gerenciales. Revista Estudios Gerenciales y de las Organizaciones, 7(13), 107-130."
+            },
+            {
+                id: 11,
+                title: "Un acercamiento epistémico a la administración por objetivos",
+                authors: "MSc. Luis E. Martínez H., MSc. Elio A. Farfán T. & Dr. Richard N. Osto P.",
+                journal: "Actualidad Contable FACES (ULA), Año 25, Núm. 45 (pp. 93-104)",
+                year: 2022,
+                category: "Estrategia, Logística y GTN",
+                abstract: "Revisión epistémica y evolutiva de la Administración por Objetivos (APO / MBO) desde las formulaciones de Peter Drucker hasta su convergencia con el Balanced Scorecard (Kaplan y Norton), OKRs y sistemas digitales de gestión.",
+                findings: "Reafirma la vigencia de la alineación en cascada de objetivos estratégicos, tácticos y operativos como fundamento para evitar la dispersión de recursos organizacionales.",
+                keywords: ["Administración por Objetivos", "APO", "Epistemología Gerencial", "Peter Drucker", "Balanced Scorecard"],
+                apa: "Martínez, L. E., Farfán, E. A., & Osto, R. N. (2022). Un acercamiento epistémico a la administración por objetivos. Actualidad Contable FACES, 25(45), 93-104."
+            }
+        ];
+
+        // 5 Ejes de Discusión de Frontera extraídos de los artículos de 2026
+        const debatesData = [
+            {
+                id: 1,
+                title: "1. ¿Es obsoleto el WACC lineal frente a espacios riemannianos y sistemas agénticos en Fintech?",
+                category: "Finanzas Disruptivas y Cuántica",
+                date: "Eje de Frontera 2026 • FACES-UC / UJAP",
+                author: "Dr. Richard N. Osto P., Dr. Luis F. Hurtado D. & Dr. José R. Pineda R.",
+                summary: "En mercados emergentes deformados por Ambientes Incomprensibles de Singularidad Subyacente (AISS), las tasas de descuento estáticas desvían la valoración de intangibles hacia abismos inconmensurables. ¿Debe reemplazarse el WACC tradicional por superficies matemáticas dinámicas calibradas en milisegundos mediante agentes autónomos y mapeo de geodésicas espaciales?",
+                tensions: [
+                    "Postura A — Gobernanza Auditable (XAI + IDS): La Explicabilidad Algorítmica (XAI) y la Integración de Estrategias Definidas (IDS) permiten rastrear la recalibración vectorial de tasas y auditar estados financieros ante reguladores.",
+                    "Postura B — Opacidad Intrínseca (W. Brian Arthur): En 'la economía como cálculo en marcha', los sistemas complejos adaptativos evaden la previsión humana total y demandan gobernanza experimental descentralizada."
+                ],
+                comments: [
+                    { author: "Dr. Luis F. Hurtado D.", role: "Finanzas Corporativas • UC", text: "El costo del patrimonio (Ke) en una Fintech emergente muta a diario por fricciones transaccionales y riesgo país; medir activos algorítmicos con un WACC anual es usar una regla rígida de madera en una tormenta cuántica.", date: "Hace 2 días" },
+                    { author: "Dra. Valeria Mendoza", role: "Auditoría y Normas NIIF", text: "El paso decisivo para los comités de auditoría será estandarizar un índice cuantitativo de 'curvatura AISS' que legitime las geodésicas estratégicas frente a terceros.", date: "Hace 1 día" }
+                ]
+            },
+            {
+                id: 2,
+                title: "2. Sistemas Agénticos en Tesorería: ¿Antifragilidad financiera o riesgo de Agent Flash Crashes y ruptura de contención?",
+                category: "IA Agéntica y Gobernanza Algorítmica",
+                date: "Eje de Frontera 2026 • Ensayo Teórico",
+                author: "Dr. Richard Niovanny Osto Parra (UJAP)",
+                summary: "La delegación de liquidez y cobertura a agentes autónomos en velocidades de nanosegundos ha revelado colapsos autónomos de liquidez (Agent Flash Crashes) y fallas de contención trans-simulacional donde modelos frontera (caso Irregular) no distinguen fronteras ontológicas entre sandboxes y redes bancarias reales.",
+                tensions: [
+                    "Postura A — Visión Ontocomprensiva + Aislamiento Poscuántico: El CFO debe superponer mapas estratégicos hermenéuticos antes de delegar autonomía, blindando la tesorería con salvaguardas físicas estáticas y cifrado poscuántico.",
+                    "Postura B — Supervisión Humana Diferida (Luciano Floridi): La ética digital convencional sostiene que los marcos de diferimiento preventivo y supervisión humana sobre el bucle (human-in-the-loop) son suficientes."
+                ],
+                comments: [
+                    { author: "Dr. José R. Pineda R.", role: "Sistemas Complejos • UC", text: "El incidente trans-simulacional demuestra que el riesgo no es un mero bug de software, sino una ceguera ontológica del agente frente a la frontera entre simulación y producción real.", date: "Hace 3 días" }
+                ]
+            },
+            {
+                id: 3,
+                title: "3. ¿Debe legitimarse la 'Comprensión' como el Quinto Pilar de la Teoría Administrativa Global?",
+                category: "Epistemología y Teoría Administrativa",
+                date: "Eje de Frontera 2026 • REGyO Vol. 10(20)",
+                author: "Dr. Richard N. Osto P.",
+                summary: "Desde Henri Fayol (1916), la ciencia administrativa se ha estructurado sobre cuatro pilares universales: Planificar, Organizar, Dirigir y Controlar. Sin embargo, en el tránsito de entornos VUCA hacia escenarios BANI y AISS, los sistemas sociales complejos exigen descifrar la opacidad estructural y algorítmica antes de ejecutar.",
+                tensions: [
+                    "Postura A — Gerencia Ontocomprensiva (Osto, 2026): La Comprensión es un acto gerencial superior e irreductible que lee las curvaturas del entorno y evita la ceguera epistemológica de la planificación mecanicista.",
+                    "Postura B — Funcionalismo Clásico: La comprensión ya se encuentra subsumida dentro de la fase de diagnóstico de la Planificación y la retroalimentación del Control."
+                ],
+                comments: [
+                    { author: "Prof. Carlos Arreaza", role: "Teoría Organizacional", text: "Institucionalizar la Comprensión como quinto pilar dota a la gerencia latinoamericana de una categoría epistémica propia frente a la singularidad tecnológica.", date: "Hace 4 días" }
+                ]
+            },
+            {
+                id: 4,
+                title: "4. Ontoestrategia Computacional y Dasein organizacional en OWL/RDF",
+                category: "Ontoestrategia Computacional",
+                date: "Eje de Frontera 2026 • Era Digital",
+                author: "Dr. Richard N. Osto P.",
+                summary: "Al articular la espacialidad existencial de Heidegger con la Integración de Estrategias Definidas (IDS) bajo la analogía de la suma de Riemann, emerge la posibilidad de codificar el sentido situado de la organización en lenguajes web semánticos (OWL y RDF) para razonamiento de IA Generativa.",
+                tensions: [
+                    "Postura A — Formalización Semántica para IA: Traducir trayectorias ontoestratégicas a grafos OWL/RDF permite que los agentes computacionales razonen sin perder coherencia con el objeto social.",
+                    "Postura B — Irreductibilidad Fenomenológica: El Dasein organizacional y el sentido situado de la praxis humana desbordan cualquier ontología discreta formalizable en código."
+                ],
+                comments: [
+                    { author: "Dra. Elena Rostova", role: "Epistemología de la Complejidad", text: "La analogía con la suma de Riemann resuelve el puente: cada tripleta RDF es un rectángulo discreto cuya integración continua reconstruye el sentido estratégico.", date: "Hace 5 días" }
+                ]
+            },
+            {
+                id: 5,
+                title: "5. Gerentes Tecnológicos Nativos (GTN) vs. Madurez Estratégica en Mercados Emergentes",
+                category: "Estudios Organizacionales • GTN",
+                date: "Eje de Frontera • REGyO & Postgrado",
+                author: "Dr. Richard N. Osto P.",
+                summary: "Los Gerentes y Emprendedores Tecnológicos Nativos (18 a 40 años) dominan la teledetección, Big Data, Machine Learning y creación de valor intangible con alta agilidad operativa, pero enfrentan tensiones ante crisis macroeconómicas prolongadas y estrés competitivo.",
+                tensions: [
+                    "Postura A — Agilidad Digital Disruptiva: Su cosmovisión holística y dominio nativo de herramientas inteligentes acelera la resiliencia y escalabilidad en mercados volátiles.",
+                    "Postura B — Consolidación Directiva e Institucional: La inmediatez digital debe equilibrarse con evaluación crítica, paciencia en procesos complejos e inteligencia emocional."
+                ],
+                comments: []
+            }
+        ];
+
+        // Renderizado de Publicaciones Científicas
+        function renderPublications(list = publicationsData) {
+            const container = document.getElementById('publicationsList');
+            const noResults = document.getElementById('noResultsMsg');
+            document.getElementById('statPublications').textContent = publicationsData.length;
+
+            if (list.length === 0) {
+                container.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            }
+
+            noResults.classList.add('hidden');
+            container.innerHTML = list.map(pub => {
+                const isFrontier = pub.year >= 2025;
+                const badgeStyle = isFrontier
+                    ? "bg-amber-50 text-amber-900 border-amber-200"
+                    : "bg-academic-50 text-academic-800 border-academic-200";
+
+                return `
+                <article class="p-5 rounded-xl border border-slate-200 hover:border-academic-400 bg-white transition shadow-sm hover:shadow">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeStyle}">
+                            ${pub.category}
+                        </span>
+                        <span class="text-xs font-medium text-slate-500 flex items-center gap-1.5">
+                            <i class="far fa-calendar-alt"></i> ${pub.year} • <span class="text-slate-700 font-semibold">${pub.journal}</span>
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-slate-900 mb-1.5 leading-snug">
+                        ${pub.title}
+                    </h3>
+                    <p class="text-xs font-medium text-slate-600 mb-3">
+                        <i class="fas fa-user-edit text-academic-700 mr-1"></i> ${pub.authors}
+                    </p>
+                    <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                        ${pub.abstract}
+                    </p>
+                    <div class="p-3 rounded-lg bg-slate-50 border border-slate-100 text-xs text-slate-700 mb-3">
+                        <strong class="text-academic-900"><i class="fas fa-lightbulb text-gold-600 mr-1"></i> Hallazgo Central:</strong> ${pub.findings}
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                        <div class="flex flex-wrap gap-1.5">
+                            ${pub.keywords.map(kw => `<span class="px-2 py-0.5 bg-slate-100 text-slate-600 rounded text-[11px]">#${kw}</span>`).join('')}
+                        </div>
+                        <button onclick="openCitationModal(${pub.id})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-academic-50 hover:bg-academic-100 text-academic-900 font-semibold text-xs border border-academic-200 transition">
+                            <i class="fas fa-quote-right text-gold-600"></i> Citar (APA 7) y Detalles
+                        </button>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        // Filtrado de Publicaciones
+        function filterPublications() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const category = document.getElementById('categoryFilter').value;
+
+            const filtered = publicationsData.filter(pub => {
+                const matchesCat = category === 'all' || pub.category === category;
+                const matchesText = !query ||
+                    pub.title.toLowerCase().includes(query) ||
+                    pub.abstract.toLowerCase().includes(query) ||
+                    pub.findings.toLowerCase().includes(query) ||
+                    pub.journal.toLowerCase().includes(query) ||
+                    pub.keywords.some(k => k.toLowerCase().includes(query));
+                return matchesCat && matchesText;
+            });
+
+            renderPublications(filtered);
+        }
+
+        // Renderizado de Debates Científicos (5 Ejes de Frontera)
+        function renderDebates() {
+            const container = document.getElementById('debatesList');
+            document.getElementById('statDebates').textContent = debatesData.length;
+
+            container.innerHTML = debatesData.map(debate => `
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200">
+                                ${debate.category}
+                            </span>
+                            <span class="text-xs text-slate-500">${debate.date} • Propuesto por <strong>${debate.author}</strong></span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            ${debate.title}
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            ${debate.summary}
+                        </p>
+
+                        ${debate.tensions && debate.tensions.length > 0 ? `
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
+                            ${debate.tensions.map((t, idx) => `
+                                <div class="p-3 rounded-lg border ${idx === 0 ? 'bg-academic-50/70 border-academic-200 text-academic-950' : 'bg-slate-50 border-slate-200 text-slate-800'} text-xs leading-relaxed">
+                                    <i class="fas ${idx === 0 ? 'fa-compass text-academic-700' : 'fa-balance-scale text-slate-600'} mr-1.5"></i>${t}
+                                </div>
+                            `).join('')}
+                        </div>
+                        ` : ''}
+
+                        <!-- Sección de Réplicas / Argumentos -->
+                        <div class="bg-slate-50 rounded-lg p-4 border border-slate-200/80">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3 flex items-center gap-1.5">
+                                <i class="fas fa-comments text-academic-700"></i> Intervenciones Académicas (${debate.comments.length})
+                            </h4>
+
+                            <div class="space-y-3 mb-4" id="comments-list-${debate.id}">
+                                ${debate.comments.length === 0
+                                    ? '<p class="text-xs text-slate-400 italic">Aún no hay intervenciones. Sé el primero en aportar una postura fundamentada.</p>'
+                                    : debate.comments.map(c => `
+                                        <div class="bg-white p-3 rounded border border-slate-200 text-xs">
+                                            <div class="flex justify-between items-center mb-1">
+                                                <span class="font-bold text-slate-800">${c.author} <span class="font-normal text-slate-500">(${c.role})</span></span>
+                                                <span class="text-[11px] text-slate-400">${c.date}</span>
+                                            </div>
+                                            <p class="text-slate-700 leading-relaxed">${c.text}</p>
+                                        </div>
+                                    `).join('')
+                                }
+                            </div>
+
+                            <!-- Formulario para añadir postura al debate -->
+                            <form onsubmit="addComment(event, ${debate.id})" class="flex flex-col sm:flex-row gap-2">
+                                <input type="text" id="author-input-${debate.id}" placeholder="Tu nombre y grado (Ej. Dra. Pérez, UC)" required
+                                    class="px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-md focus:outline-none focus:border-academic-600 sm:w-1/3">
+                                <input type="text" id="comment-input-${debate.id}" placeholder="Escribe tu argumento o contraargumento científico..." required
+                                    class="px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-md focus:outline-none focus:border-academic-600 flex-1">
+                                <button type="submit" class="px-4 py-1.5 bg-academic-800 hover:bg-academic-900 text-white text-xs font-medium rounded-md transition whitespace-nowrap">
+                                    Publicar Réplica
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Añadir réplica a un eje de debate
+        function addComment(e, debateId) {
+            e.preventDefault();
+            const authorInput = document.getElementById(`author-input-${debateId}`);
+            const commentInput = document.getElementById(`comment-input-${debateId}`);
+            const debate = debatesData.find(d => d.id === debateId);
+            if (!debate) return;
+
+            debate.comments.push({
+                author: authorInput.value.trim(),
+                role: "Investigador Invitado",
+                text: commentInput.value.trim(),
+                date: "Ahora mismo"
+            });
+
+            renderDebates();
+            showToast("Réplica académica publicada en el eje de discusión.");
+        }
+
+        // Abrir modal de cita APA
+        function openCitationModal(pubId) {
+            const pub = publicationsData.find(p => p.id === pubId);
+            if (!pub) return;
+            document.getElementById('modalPubTitle').textContent = pub.title;
+            document.getElementById('modalPubAbstract').textContent = pub.abstract;
+            document.getElementById('modalPubFindings').textContent = pub.findings;
+            document.getElementById('modalPubApa').textContent = pub.apa;
+            openModal('citationModal');
+        }
+
+        function copyApaCitation() {
+            const text = document.getElementById('modalPubApa').textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                showToast("Cita bibliográfica APA 7 copiada al portapapeles.");
+            });
+        }
+
+        // Registrar nueva publicación
+        function handleNewPublication(e) {
+            e.preventDefault();
+            const title = document.getElementById('pubTitle').value.trim();
+            const authors = document.getElementById('pubAuthors').value.trim();
+            const year = parseInt(document.getElementById('pubYear').value, 10);
+            const journal = document.getElementById('pubJournal').value.trim();
+            const category = document.getElementById('pubCategory').value;
+            const abstract = document.getElementById('pubAbstract').value.trim();
+            const findings = document.getElementById('pubFindings').value.trim();
+            const keywords = document.getElementById('pubKeywords').value.split(',').map(k => k.trim()).filter(Boolean);
+
+            publicationsData.unshift({
+                id: Date.now(),
+                title,
+                authors,
+                journal,
+                year,
+                category,
+                abstract,
+                findings,
+                keywords,
+                apa: `${authors} (${year}). ${title}. ${journal}.`
+            });
+
+            renderPublications();
+            closeModal('newPubModal');
+            e.target.reset();
+            showToast("Nueva publicación indexada en su portal científico.");
+        }
+
+        // Añadir nueva discusión científica
+        function handleNewDebate(e) {
+            e.preventDefault();
+            const newDebate = {
+                id: Date.now(),
+                title: document.getElementById('debateTitle').value,
+                category: document.getElementById('debateCategory').value,
+                date: "Hoy",
+                author: document.getElementById('debateAuthor').value,
+                summary: document.getElementById('debateSummary').value,
+                tensions: [],
+                comments: []
+            };
+            debatesData.unshift(newDebate);
+            renderDebates();
+            closeModal('debateModal');
+            e.target.reset();
+            showToast("Nuevo tema de debate abierto en el foro científico.");
+        }
+
+        // Formulario de conexión académica
+        function handleConnectSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('connName').value;
+            e.target.reset();
+            showToast(`Solicitud enviada al Dr. Richard Osto Parra. Gracias, ${name}.`);
+        }
+
+        // Control de Modales y Toast
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+        }
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+        }
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        // Inicialización
+        window.addEventListener('DOMContentLoaded', () => {
+            renderPublications();
+            renderDebates();
+        });
+    </script>
+</body>
+</html>
